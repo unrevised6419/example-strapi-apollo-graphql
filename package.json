@@ -1,0 +1,17 @@
+{
+	"name": "example-strapi-apollo-graphql",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@allindevelopers/prettier-config": "^1.1.0",
+		"prettier": "^3.7.3"
+	},
+	"prettier": "@allindevelopers/prettier-config"
+}
