@@ -7,13 +7,8 @@ import { ApolloProvider } from "@apollo/client/react";
 const client = new ApolloClient({
 	link: new HttpLink({ uri: "http://localhost:1337/graphql" }),
 	cache: new InMemoryCache({
-		// NOTE: Comment this out and the cache is no longer normalized
-		dataIdFromObject: (o) => {
-			const maybeEntityId = o["documentId"];
-			const maybeComponentId = o["id"];
-			const id = maybeEntityId ?? maybeComponentId;
-			return `${o.__typename}:${id}`;
-		},
+		// NOTE: Commenting this out will break the flat cache structure
+		dataIdFromObject: (o) => `${o.__typename}:${o["documentId"]}`,
 	}),
 });
 

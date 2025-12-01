@@ -12,6 +12,8 @@ const GET_ARTICLES = gql`
 
 function App() {
 	useQuery(GET_ARTICLES);
+
+	return null;
 }
 
 export default App;
